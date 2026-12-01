@@ -1,5 +1,5 @@
 {
-  "is_maintenance": true,
+  "is_maintenance": false,
   "maintenance_title": "Under Maintenance",
   "maintenance_message": "The app is currently undergoing maintenance and system improvements. Thank you for your patience, we will be back shortly.",
   "min_version_name": "1.7.1",

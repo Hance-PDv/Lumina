@@ -1,7 +1,7 @@
 {
-  "min_version_name": "1.7.5",
-  "is_force_update":  false,
-  "title": "New Update",
-  "message": "• More accurate search results with sharper album artwork and lower data usage.\n\n• Replaced the Mixes dialog with a dedicated full-screen page for a smoother experience.\n\n• Smoother track seeking with reduced data consumption when skipping.\n\n• App-wide UI refinements and a redesigned update screen.\n\n• Pressing the back button or using the back gesture now moves the app to the background instead of closing it.\n\n• General performance improvements and playback service fixes.",
-  "update_url": "https://hance-pdv.github.io/"
+"min_version_name": "1.7.5",
+"is_force_update": false,
+"title": "Update Required",
+"message": "You are using an outdated version of Nox Sound. Please update to the latest version to continue using the app and receive future updates.\n\nThe update system has been improved to ensure reliable access to the latest releases.",
+"update_url": "https://hance-pdv.github.io/"
 }
